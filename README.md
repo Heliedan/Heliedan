@@ -1,8 +1,16 @@
 # Hi, I'm Heliedan 👋
 
-I run a self-hosted seedbox and my own network services (Swizzin, ruTorrent, Pi-hole, Unbound, DNS over HTTPS, WireGuard), and I use them every day, including on an iPad. When something breaks, I reproduce it, report it with exact steps, and send a small fix tested before and after.
+I run my own seedbox and network services. When something breaks, I reproduce it, report it, and send a small tested fix.
 
-## Merged contributions
+<img src="https://raw.githubusercontent.com/Heliedan/Heliedan/main/terminal.svg" alt="Merged pull requests per project" width="640">
+
+<details>
+<summary><b>What each fix does</b></summary>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Heliedan/Heliedan/main/timeline-dark.svg">
+  <img src="https://raw.githubusercontent.com/Heliedan/Heliedan/main/timeline-light.svg" alt="Merged pull requests over time" width="640">
+</picture>
 
 - **ruTorrent:**
   - I translated the French interface strings that were still in English and fixed wrong translations ([#3458](https://github.com/Novik/ruTorrent/pull/3458)).
@@ -34,18 +42,13 @@ I run a self-hosted seedbox and my own network services (Swizzin, ruTorrent, Pi-
 - **flood** (web interface for torrent clients): with Transmission, a magnet link still waiting for its metadata is no longer counted as complete ([#1414](https://github.com/jesec/flood/pull/1414)).
 - **go-qbittorrent** (the qBittorrent library used by autobrr and qui): after the last re-announce, the trackers are now checked one more time, so a torrent whose tracker has just come back is no longer deleted ([#183](https://github.com/autobrr/go-qbittorrent/pull/183)).
 
+</details>
+
 Under review, among others: mkbrr, cross-seed, fail2ban, Swizzin and its dashboard. [All my pull requests](https://github.com/search?q=author%3AHeliedan+is%3Apr&type=pullrequests).
 
 ## My project
 
-**[My edition of the Swizzin dashboard](https://github.com/Heliedan/swizzin_dashboard)** (unofficial):
-- live CPU, RAM, disk and network cards and graphs, with a disk-full alert;
-- an optional Overview layout, arranged by each account;
-- pending updates, panel sign-ins, top processes and the logs of each service;
-- login protection, and browsers that stay signed in for 30 days;
-- an optional App Store to install and uninstall apps from the panel (off by default: a new install adds no service that runs as root).
-
-It is tested on Ubuntu 20.04 to 24.04 and Debian 11 and 12. Latest release: [heliedan-3.2](https://github.com/Heliedan/swizzin_dashboard/releases/tag/heliedan-3.2).
+**[My edition of the Swizzin dashboard](https://github.com/Heliedan/swizzin_dashboard)** (unofficial): live graphs, pending updates, service logs, login protection and an optional App Store. Latest release: [heliedan-3.2](https://github.com/Heliedan/swizzin_dashboard/releases/tag/heliedan-3.2).
 
 ## How I work
 
